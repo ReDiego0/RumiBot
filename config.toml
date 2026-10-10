@@ -1,0 +1,86 @@
+[bot]
+name = "Rumi Bot"
+language = "es"
+guild_id = 1548882536413798460
+timezone = "Europe/Madrid"
+database_path = "data/rumibot.sqlite3"
+log_level = "INFO"
+
+[ui]
+components_v2 = true
+traditional_embeds = false
+
+[discord]
+sync_commands = true
+
+[discord.channels]
+ticket_panel = 1548901973980479580
+ticket_logs = 1548902327774085241
+suggestion_panel = 1548901003733106738
+suggestion_review = 1551287661216399391
+suggestion_public = 1551287810672033943
+survey_public = 1548901088659247175
+survey_control = 1553826787803271248
+twitch = 0
+welcome = 0
+
+[discord.roles]
+staff = [1548888790813114368]
+member = 0
+
+[discord.categories]
+tickets = 1553861050217144350
+
+[tickets]
+enabled = true
+delete_channel_after_transcript = true
+staff_application_enabled = false
+
+[tickets.categories.support]
+enabled = true
+label = "Soporte general"
+
+[tickets.categories.player_report]
+enabled = true
+label = "Reportar usuario"
+
+[tickets.categories.bug_report]
+enabled = true
+label = "Reportar bug/error"
+
+[tickets.categories.staff_application]
+enabled = false
+label = "Postular a Staff"
+
+[tickets.categories.purchases]
+enabled = true
+label = "Compras"
+
+[surveys]
+enabled = true
+results_hidden_while_open = true
+allow_vote_change = true
+
+[suggestions]
+enabled = true
+votes_are_final = true
+votes_affect_workflow = false
+
+[suggestions.dm]
+validated = "Tu sugerencia {code} ha sido validada y pasa a la etapa de aceptación."
+invalid = "Tu sugerencia {code} no ha sido validada.\nMotivo: {reason}"
+duplicate = "Tu sugerencia {code} se ha marcado como duplicada de {reference}.\nMotivo: {reason}"
+
+[twitch]
+enabled = true
+check_interval_seconds = 300
+announce_repeat_live_stream = false
+
+[welcome]
+enabled = false
+
+[transcripts]
+format = "html"
+delete_ticket_only_after_log_success = true
+embed_attachments = true
+max_size_mb = 8
