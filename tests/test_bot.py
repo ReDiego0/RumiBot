@@ -91,6 +91,7 @@ async def test_setup_hook_connects_database_and_registers_cogs(
     assert {command.name for command in bot.tree.get_commands()} == {
         "ping",
         "config",
+        "bienvenida",
         "sugerir",
         "encuesta",
         "ticket",

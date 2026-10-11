@@ -25,6 +25,7 @@ class BotSettings:
 
 @dataclass(frozen=True, slots=True)
 class ChannelSettings:
+    general: int
     ticket_panel: int
     ticket_logs: int
     suggestion_panel: int
@@ -108,6 +109,7 @@ class TwitchSettings:
 @dataclass(frozen=True, slots=True)
 class WelcomeSettings:
     enabled: bool
+    announce_joins: bool
 
 
 @dataclass(frozen=True, slots=True)
@@ -174,6 +176,7 @@ def load_settings(path: Path = DEFAULT_CONFIG_PATH) -> Settings:
             sync_commands=_field(discord, "sync_commands", bool),
         ),
         channels=ChannelSettings(
+            general=_field(channels, "general", int),
             ticket_panel=_field(channels, "ticket_panel", int),
             ticket_logs=_field(channels, "ticket_logs", int),
             suggestion_panel=_field(channels, "suggestion_panel", int),
@@ -225,6 +228,7 @@ def load_settings(path: Path = DEFAULT_CONFIG_PATH) -> Settings:
         ),
         welcome=WelcomeSettings(
             enabled=_field(welcome, "enabled", bool),
+            announce_joins=_field(welcome, "announce_joins", bool),
         ),
         transcripts=TranscriptSettings(
             format=_field(transcripts, "format", str),
@@ -313,6 +317,10 @@ def configuration_issues(settings: Settings) -> tuple[str, ...]:
     if settings.welcome.enabled:
         _require_channel(issues, settings.channels.welcome, "discord.channels.welcome")
         _require_id(issues, settings.roles.member, "discord.roles.member")
+
+    if settings.welcome.announce_joins:
+        _require_channel(issues, settings.channels.general, "discord.channels.general")
+        _require_channel(issues, settings.channels.welcome, "discord.channels.welcome")
 
     if (
         settings.tickets.enabled or settings.surveys.enabled or settings.suggestions.enabled

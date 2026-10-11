@@ -14,6 +14,7 @@ from rumibot.database import Database, resolve_database_path
 from rumibot.suggestions.cog import SuggestionCog
 from rumibot.surveys.cog import SurveyCog
 from rumibot.tickets.cog import TicketCog
+from rumibot.welcome.cog import WelcomeCog
 
 log = logging.getLogger(__name__)
 
@@ -37,6 +38,7 @@ class RumiBot(commands.Bot):
         await self.database.connect()
         await self.add_cog(PingCog(self))
         await self.add_cog(ConfigCog(self.settings, self.database))
+        await self.add_cog(WelcomeCog(self.settings, self.database))
         if self.settings.suggestions.enabled:
             suggestions = SuggestionCog(self.settings, self.database)
             await self.add_cog(suggestions)

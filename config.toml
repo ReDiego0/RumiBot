@@ -3,7 +3,7 @@ name = "Rumi Bot"
 language = "es"
 guild_id = 1548882536413798460
 timezone = "Europe/Madrid"
-database_path = "data/rumibot.sqlite3"
+database_path = "C:/RumiBot/data/rumibot.sqlite3"
 log_level = "INFO"
 
 [ui]
@@ -14,6 +14,7 @@ traditional_embeds = false
 sync_commands = true
 
 [discord.channels]
+general = 1548901174998990901
 ticket_panel = 1548901973980479580
 ticket_logs = 1548902327774085241
 suggestion_panel = 1548901003733106738
@@ -22,7 +23,7 @@ suggestion_public = 1551287810672033943
 survey_public = 1548901088659247175
 survey_control = 1553826787803271248
 twitch = 0
-welcome = 0
+welcome = 1548900729471893614
 
 [discord.roles]
 staff = [1548888790813114368]
@@ -78,6 +79,7 @@ announce_repeat_live_stream = false
 
 [welcome]
 enabled = false
+announce_joins = true
 
 [transcripts]
 format = "html"

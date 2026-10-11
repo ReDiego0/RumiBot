@@ -1,0 +1,59 @@
+{
+  "_comment": "RumiBot - bot de Discord de RUMI Network (Python 3.14). Importar como archivo, no pegar en el chat.",
+  "meta": {
+    "version": "PTDL_v2",
+    "update_url": null
+  },
+  "exported_at": "2026-10-11T00:00:00+00:00",
+  "name": "RumiBot",
+  "author": "re.diego.maldonado@gmail.com",
+  "description": "Bot de Discord (discord.py) para la network RUMI. Python 3.14.",
+  "features": [],
+  "docker_images": {
+    "Python 3.14": "ghcr.io/ptero-eggs/yolks:python_3.14"
+  },
+  "file_denylist": [],
+  "startup": "cd /home/container && PYTHONPATH=/home/container/src:/home/container/.local/lib/python3.14/site-packages /usr/local/bin/python -m rumibot",
+  "config": {
+    "files": "{}",
+    "startup": "{\"done\": \"Conectado como\"}",
+    "logs": "{}",
+    "stop": "^C"
+  },
+  "scripts": {
+    "installation": {
+      "script": "#!/bin/ash\nset -e\ncd /mnt/server || exit 1\n\npip install --no-cache-dir --prefix /mnt/server/.local --upgrade pip wheel\npip install --no-cache-dir --prefix /mnt/server/.local \"discord.py==2.7.1\" \"python-dotenv>=1.1,<2\" \"aiosqlite>=0.21,<1\" \"aiohttp>=3.12,<4\" \"matplotlib>=3.11,<4\" \"Pillow>=11,<13\" \"DiscordTranscript==1.6.1\"\n\nmkdir -p data\necho \"RumiBot: dependencias instaladas\"",
+      "container": "ghcr.io/ptero-eggs/yolks:python_3.14",
+      "entrypoint": "ash"
+    }
+  },
+  "variables": [
+    {
+      "name": "Discord Token",
+      "description": "Token del bot de Discord.",
+      "env_variable": "DISCORD_TOKEN",
+      "default_value": "",
+      "user_viewable": false,
+      "user_editable": false,
+      "rules": "required|string"
+    },
+    {
+      "name": "Twitch Client ID",
+      "description": "Client ID de Twitch (obligatorio aunque Twitch este desactivado).",
+      "env_variable": "TWITCH_CLIENT_ID",
+      "default_value": "",
+      "user_viewable": false,
+      "user_editable": false,
+      "rules": "required|string"
+    },
+    {
+      "name": "Twitch Client Secret",
+      "description": "Client Secret de Twitch.",
+      "env_variable": "TWITCH_CLIENT_SECRET",
+      "default_value": "",
+      "user_viewable": false,
+      "user_editable": false,
+      "rules": "required|string"
+    }
+  ]
+}

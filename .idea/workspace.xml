@@ -4,7 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4c3fd9c7-6873-40bc-8c84-f9a85aeea406" name="Changes" comment="" />
+    <list default="true" id="4c3fd9c7-6873-40bc-8c84-f9a85aeea406" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config.toml" beforeDir="false" afterPath="$PROJECT_DIR$/config.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/rumibot/assets.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/rumibot/assets.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/rumibot/assets/sugerencias.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/rumibot/assets/sugerencias.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/rumibot/assets/tickets.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/rumibot/assets/tickets.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/rumibot/bot.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/rumibot/bot.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/rumibot/common/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/rumibot/common/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/rumibot/common/permissions.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/rumibot/common/permissions.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/rumibot/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/rumibot/config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_bot.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_bot.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -17,6 +28,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ReDiego0&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ReDiego0/RumiBot.git&quot;,
+    &quot;accountId&quot;: &quot;8a0aefcd-617f-476a-8342-49c63f90fe30&quot;
+  }
+}</component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
@@ -35,9 +58,11 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "android.gradle.sync.needed": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
     "nodejs_package_manager_path": "npm",
@@ -62,7 +87,8 @@
       <option name="presentableId" value="Default" />
       <updated>1790985269074</updated>
       <workItem from="1790985271279" duration="52000" />
-      <workItem from="1791648733377" duration="64000" />
+      <workItem from="1791648733377" duration="141000" />
+      <workItem from="1791760945969" duration="6000" />
     </task>
     <servers />
   </component>
